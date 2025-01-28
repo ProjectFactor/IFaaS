@@ -19,11 +19,11 @@ p           = sys.argv[3]
 #get some data needed to build the transaction
 n_poolid = run( "./factorn-cli getdeadpoolid "    + str(n) , stdout=PIPE, universal_newlines=True, shell=True ).stdout
 dp_entry = run( "./factorn-cli getdeadpoolentry " + n_poolid , stdout=PIPE, universal_newlines=True, shell=True ).stdout
-dp_entry = json.loads(dp_entry)["entries"]
+dp_entry = json.loads(dp_entry)["entries"].__str__().replace("'","\"").replace("False","false")
 
 print()
 print("Claim deadpool entry txn.")
-command1 = "./factorn-cli claimdeadpooltxs '" + dp_entry.__str__().replace("'","\"") + "' " + "  ".join( [ address, p ] )  
+command1 = "./factorn-cli claimdeadpooltxs '" + dp_entry + "' " + "  ".join( [ address, p ] )  
 print(command1)
 result = run(  command1   , stdout=PIPE, universal_newlines=True, shell=True)
 print(result.stdout)
