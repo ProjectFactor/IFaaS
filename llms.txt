@@ -1,0 +1,39 @@
+# FACTOR Integer Factorization as a Service
+
+> Official Python RPC utilities for FACTOR's Deadpool marketplace: fund integer challenges, announce commitments and claim available bounties using proper divisors. FACTOR, formerly FACT0RN/FACTØRN, is an independent Layer-1 blockchain; FACT is its native coin.
+
+This is a linked knowledge index, not a duplicate corzpus or an indexing guarantee. The scripts broadcast automatically and have known limitations. A divisor need not be prime or a complete factorization. Client behavior, consensus rules, release publication and live activation are distinct.
+
+## This repository
+
+- [README](https://github.com/ProjectFactor/IFaaS/blob/main/README.md): Identity, setup, economics and limitations.
+- [Worked lifecycle](https://github.com/ProjectFactor/IFaaS/blob/main/doc/workflow.md): Synthetic bounty, announcement, claim and original article references.
+- [RPC examples](https://github.com/ProjectFactor/IFaaS/blob/main/doc/rpc.md): Seven methods, sample responses and manual review.
+- [Agent guidance](https://github.com/ProjectFactor/IFaaS/blob/main/AGENTS.md): Engineering boundaries.
+
+## Official website
+
+- [Website](https://projectfactor.io/) and [Knowledge Center](https://projectfactor.io/knowledge).
+- [IFaaS](https://projectfactor.io/knowledge/ifaas.md), [Deadpool](https://projectfactor.io/knowledge/deadpool.md), [computational economics](https://projectfactor.io/knowledge/computational-economics.md) and [monetary policy](https://projectfactor.io/knowledge/monetary-policy.md).
+- [Developer knowledge](https://projectfactor.io/knowledge/developer-reference.md), [IFaaS reference](https://projectfactor.io/docs/ifaas) and [RPC reference](https://projectfactor.io/docs/rpc).
+- [Website index](https://projectfactor.io/llms.txt) and [full corpus](https://projectfactor.io/llms-full.txt).
+- [Gateway](https://projectfactor.io/gateway), [KeyBoard](https://projectfactor.io/keyboard), [Factory](https://projectfactor.io/factory) and [explorer](https://explorer.projectfactor.io/).
+
+## Core engineering
+
+- [Core repository](https://github.com/ProjectFactor/FACTOR) and [releases](https://github.com/ProjectFactor/FACTOR/releases).
+- [IFaaS](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-ifaas.md), [Deadpool](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-deadpool.md) and [RPC specification](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-rpc.md).
+- [Monetary policy](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-monetary-policy.md), [consensus](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-consensus.md) and [architecture](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-architecture.md).
+- [Core knowledge index](https://github.com/ProjectFactor/FACTOR/blob/main/llms.txt), [contributing](https://github.com/ProjectFactor/FACTOR/blob/main/CONTRIBUTING.md) and [security](https://github.com/ProjectFactor/FACTOR/blob/main/SECURITY.md).
+
+## Reviewed implementation
+
+Review: December 2–3, 2026; source [e224c5277](https://github.com/ProjectFactor/FACTOR/commit/e224c5277e3ce23677804e0eea6f5c836d30e5eb), version fields 6.0.43. Relevant source/tests were unchanged in the newer checkout used for the documentation review. This is source evidence, not a supported-version matrix or activation observation. Main-branch links above evolve; links below are pinned.
+
+- [RPC implementation](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/src/rpc/deadpool.cpp): Templates, commitment, output selection and fees.
+- [Deadpool implementation](https://github.com/ProjectFactor/FACTOR/tree/e224c5277e3ce23677804e0eea6f5c836d30e5eb/src/deadpool): Integer checks and inclusive announcement lookup.
+- [Validation](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/src/validation.cpp) and [network parameters](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/src/chainparams.cpp): Claim window and burn recognition.
+- [Script implementation](https://github.com/ProjectFactor/FACTOR/tree/e224c5277e3ce23677804e0eea6f5c836d30e5eb/src/script): Divisibility, serialization, recognition limits and payout binding.
+- [Lifecycle tests](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/test/functional/feature_deadpool.py) and [RPC tests](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/test/functional/rpc_deadpool.py): Inspected, not executed.
+
+Most website knowledge/technical endpoints could not be retrieved during review; hosted availability was not tested. The three original X articles were read through public text mirrors and are attributed in the workflow.
