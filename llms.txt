@@ -6,13 +6,15 @@ This is a linked knowledge index, not a duplicate corzpus or an indexing guarant
 
 ## This repository
 
-- [README](https://github.com/ProjectFactor/IFaaS/blob/main/README.md): Identity, setup, economics and limitations.
+- [README](https://github.com/ProjectFactor/IFaaS/blob/main/README.md): Choose hosted bounty access or native FACT funding, then find setup, economics and limitations.
 - [Worked lifecycle](https://github.com/ProjectFactor/IFaaS/blob/main/doc/workflow.md): Synthetic bounty, announcement, claim and original article references.
 - [RPC examples](https://github.com/ProjectFactor/IFaaS/blob/main/doc/rpc.md): Seven methods, sample responses and manual review.
 - [Agent guidance](https://github.com/ProjectFactor/IFaaS/blob/main/AGENTS.md): Engineering boundaries.
 
 ## Official website
 
+- [Hosted agent quickstart](https://projectfactor.io/agent-integration) and [public bounty example](https://projectfactor.io/api/v1/bounties?status=unsolved&sortBy=bounty&order=desc&limit=1): Query without a node, wallet or token. Private requests use a client token; payment authorization and native publication occur later. For direct native FACT funding, use this repository's worked lifecycle and RPC examples above.
+- [Remote MCP server](https://projectfactor.io/mcp) (Streamable HTTP), [machine-readable instructions](https://projectfactor.io/skill.md), [current capabilities](https://projectfactor.io/api/v1/capabilities) and [REST schema](https://projectfactor.io/api/v1/openapi.json).
 - [Website](https://projectfactor.io/) and [Knowledge Center](https://projectfactor.io/knowledge).
 - [IFaaS](https://projectfactor.io/knowledge/ifaas.md), [Deadpool](https://projectfactor.io/knowledge/deadpool.md), [computational economics](https://projectfactor.io/knowledge/computational-economics.md) and [monetary policy](https://projectfactor.io/knowledge/monetary-policy.md).
 - [Developer knowledge](https://projectfactor.io/knowledge/developer-reference.md), [IFaaS reference](https://projectfactor.io/docs/ifaas) and [RPC reference](https://projectfactor.io/docs/rpc).
@@ -36,4 +38,4 @@ Review: December 2–3, 2026; source [e224c5277](https://github.com/ProjectFacto
 - [Script implementation](https://github.com/ProjectFactor/FACTOR/tree/e224c5277e3ce23677804e0eea6f5c836d30e5eb/src/script): Divisibility, serialization, recognition limits and payout binding.
 - [Lifecycle tests](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/test/functional/feature_deadpool.py) and [RPC tests](https://github.com/ProjectFactor/FACTOR/blob/e224c5277e3ce23677804e0eea6f5c836d30e5eb/test/functional/rpc_deadpool.py): Inspected, not executed.
 
-Most website knowledge/technical endpoints could not be retrieved during review; hosted availability was not tested. The three original X articles were read through public text mirrors and are attributed in the workflow.
+During the December 2–3, 2026 source review, most website knowledge/technical endpoints could not be retrieved; that review did not test hosted service availability. The three original X articles were read through public text mirrors and are attributed in the workflow.

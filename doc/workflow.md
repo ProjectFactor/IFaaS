@@ -2,6 +2,8 @@
 
 [Overview and setup](../README.md) · [RPC examples](rpc.md)
 
+For bounty reads without a node, wallet or token, or for hosted requests, start with the [hosted agent quickstart](https://projectfactor.io/agent-integration). This guide covers native funding and settlement in FACT through your own node.
+
 The requester funds the challenge; a solver announces a divisor and later claims available bounty outputs. This example is synthetic and has **not been executed**. For experiments, use isolated regtest and disposable wallets. The Python scripts automatically broadcast and always use the default connection of bare `./factorn-cli`; verify that connection before running them.
 
 ## Fund an integer

@@ -2,6 +2,11 @@
 
 IFaaS is FACTOR's on-chain marketplace for funded integer factorization challenges. These three Python utilities use FACTOR Core RPC to **fund a Deadpool bounty, announce a divisor and claim available rewards**.
 
+| I want to… | Start here |
+| --- | --- |
+| Query or request a bounty through the hosted service. | [Hosted agent quickstart](https://projectfactor.io/agent-integration) · [Public bounty example](https://projectfactor.io/api/v1/bounties?status=unsolved&sortBy=bounty&order=desc&limit=1). Public reads need no node, wallet or token. Private request creation uses a client token; wallet-owner payment authorization and operator publication of the native bounty occur later. |
+| Fund, announce, or claim through my own FACTOR node. | [Worked example using FACT](doc/workflow.md) · [RPC reference](doc/rpc.md). Use a synchronized FACTOR Core node with Deadpool active; entry/announcement writes also require a loaded wallet, spendable FACT and signing access. **The supplied scripts broadcast automatically.** |
+
 [FACTOR](https://projectfactor.io/), formerly FACT0RN/FACTØRN, is an independent Layer-1 blockchain using integer factorization as its principal proof-of-work challenge. FACT is its native coin. IFaaS runs on that chain; it has no separate token.
 
 [Worked example](doc/workflow.md) · [RPC reference and examples](doc/rpc.md) · [Knowledge index](llms.txt) · [Agent guidance](AGENTS.md)
@@ -76,7 +81,7 @@ Keep RPC private and protect credentials, wallet backups and unrevealed divisors
 
 ## Resources and contributing
 
-Start with the [Knowledge Center](https://projectfactor.io/knowledge), [Core IFaaS guide](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-ifaas.md) and [local knowledge index](llms.txt), which connects website knowledge, engineering specifications, implementation and tests. The [workflow](doc/workflow.md#original-articles) also credits the three original Deadpool articles and explains their outdated claims. Most website knowledge/technical endpoints were unavailable during review; hosted service availability was not tested.
+Start with the [Knowledge Center](https://projectfactor.io/knowledge), [Core IFaaS guide](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-ifaas.md) and [local knowledge index](llms.txt), which connects website knowledge, engineering specifications, implementation and tests. The [workflow](doc/workflow.md#original-articles) also credits the three original Deadpool articles and explains their outdated claims. During the December 2–3, 2026 source review, most website knowledge/technical endpoints could not be retrieved; that review did not test hosted service availability.
 
 Protocol rules were checked against Core source with version fields 6.0.43; the exact source is recorded in the index. Actual node versions, deployments and validated chain state govern behavior.
 

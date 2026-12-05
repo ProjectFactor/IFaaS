@@ -2,6 +2,8 @@
 
 [Overview](../README.md) · [Worked lifecycle](workflow.md) · [Core RPC specification](https://github.com/ProjectFactor/FACTOR/blob/main/doc/factor-rpc.md)
 
+To inspect bounties without running a node, use the [hosted agent quickstart](https://projectfactor.io/agent-integration). This guide covers your own node; see also the [native node RPC guide](https://projectfactor.io/docs/rpc).
+
 Use `./factorn-cli help <method>` for your node's schema. Large integers are decimal **strings**; amounts are FACT, with `100,000,000` base units per FACT. Use exact decimal or integer arithmetic for money. All methods except `getdeadpoolid` check Deadpool activation; discovery and ID-based claims also need the index.
 
 ## Methods and script mapping
